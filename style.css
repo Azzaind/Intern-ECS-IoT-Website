@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Pinyon+Script&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap');
+
+*,
+html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.layouts {
+    max-width: 506px;
+    background-color: #F2F2F2;
+    margin: 0 auto;
+    height: 100vh;
+    border: 1px solid #000;
+}
+
+.topbar {
+    background-color: #2B5580;
+    padding: 22px;
+    color: white;
+    text-align: center;
+    font-size: 16px;
+}
+
+.topbar h3 {
+    font-weight: 650;
+}
+
+.tittle {
+    width: 100%;
+    font-size: 22px;
+    text-align: center;
+    padding: 16px;
+    box-sizing: border-box;
+    color: #2B5580;
+}
+
+.items {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 16px;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 16px;
+    background-color: white;
+    box-shadow: 0px 0px 1px 3px #999;
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+}
+
+.item-image {
+    width: 145px;
+    object-fit: cover;
+
+
+}
+
+.toggle {
+    width: 60px;
+    height: 34px;
+    background-color: #B3B3B3;
+    border-radius: 20px;
+    cursor: pointer;
+    position: relative;
+    transition: background-color 0.3s ease;
+}
+
+.circle {
+    width: 26px;
+    height: 26px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    transition: transform 0.3s ease;
+}
+
+.toggle.active {
+    background-color: #4CAF50;
+}
+
+.toggle.active .circle {
+    transform: translate(26px);
+}
+
+.ldr-section {
+    width: 100%;
+    font-size: 22px;
+    text-align: center;
+    padding: 16px;
+    box-sizing: border-box;
+    color: #2B5580;
+}
+
+.ldr-section h3 {
+    font-weight: 700;
+}
+
+.ldr-display{
+    width: 95%;
+    height: 120px;
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+    border-radius: 20px;
+    box-shadow: 0px 0px 1px 3px #999;
+}
+
+.ldr{
+    gap: 10px;
+    padding: 10px;
+    margin: 3px auto;
+    font-size: 12px;
+    color: #2B5580;
+    align-items: center;
+    text-align: center;
+}
+
+.ldr h2{
+    font-size: 30px;
+    font-weight: 700;
+    margin: 4px;
+    color: #B2890C;
+}
+
+.connectStatus{
+    font-size: 16px;
+    padding: 16px;
+    text-align: center;
+    margin: auto;
+}
+
